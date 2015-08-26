@@ -1,1 +1,1 @@
-Pagina dedicada a equipe de TI do Pagcontas
+O setor de TI se divide basicamente em três áreas de atuação: infraestrutura, software e banco de dados. Na primeira estão analistas de suporte técnico e administradores de redes; na segunda, programadores e desenvolvedores; na terceira, administradores de banco de dados (conhecidos como ADBs) e especialistas em servidores.
