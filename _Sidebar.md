@@ -23,7 +23,7 @@
 	href="https://github.com/pagcontas/wiki/wiki/Ti-Pagcontas">Lojas</a>
 </strong><br>
 <strong><a
-	href="https://github.com/pagcontas/wiki/wiki/Ti-Pagcontas">RH</a>
+	href="https://github.com/pagcontas/wiki/wiki/Ti-Pagcontas">Recursos Humanos</a>
 </strong><br>
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Ti-Pagcontas">Tecnologia da Informação</a>
