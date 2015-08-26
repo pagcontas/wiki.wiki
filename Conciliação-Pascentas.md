@@ -1,0 +1,1 @@
+Conciliação bancária é a simples conferência das contas bancárias com o controle financeiro interno. A conciliação bancária tem como objetivo verificar se está tudo correto no controle interno ou se há inconsistências de dados.
