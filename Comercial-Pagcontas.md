@@ -1,1 +1,1 @@
-**# Bem Vindo ao Wiki do Pagcontas**
+**Setor Comercial**: visa oferecer produtos aos clientes buscando satisfazer suas necessidades, traça estratégias de divulgação tanto da empresa como de seus produtos e/ou serviços, prospecta novos clientes e busca fidelizar os já conquistados. 
