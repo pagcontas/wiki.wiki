@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Uma Wiki empresarial ou wiki corporativa é uma wiki usada numa empresa ou no contexo organizacional, especialmente para promover o compartilhamento do conhecimento interno.
