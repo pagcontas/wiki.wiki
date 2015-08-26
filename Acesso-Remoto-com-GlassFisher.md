@@ -27,3 +27,4 @@ $ ./asadmin change-admin-password --> admin
 
 $ ./asadmin enable-secure-admin --> admin admin
 
+[Acesso Remoto](http://www.jvmhost.com/knowledgebase/article/226/glassfish--secure-admin-must-be-enabled-to-access-the-das-remotely/)
