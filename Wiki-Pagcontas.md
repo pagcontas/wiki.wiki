@@ -1,0 +1,7 @@
+Uma Wiki empresarial ou wiki corporativa é uma wiki usada numa empresa ou no contexo organizacional, especialmente para promover o compartilhamento do conhecimento interno.
+Abaixo serão apresentados algumas dicas sobre o uso de wikis no meio corporativo que podem ser aplicadas a quaisquer redes sociais que utilizam este sistema ou outras ferramentas colaborativas baseadas na Internet, tais como:
+* Massa Crítica - É necessário que um número significativo de membros de uma rede (ou empresa) estejam dispostos, capacitados e utilizem o sistema para que ele traga os resultados esperados;
+* Cultura - Os wikis são uma ferramenta colaborativa que poderá funcionar “se” na organização ou rede houver, de fato, interesse e desejo em colaborar;
+* Atualização - Os conteúdos precisam ser atualizados com freqüência para que todos percebam os benefícios de entrar e colaborar no sistema;
+* Administração - Por mais que o sistema seja colaborativo e horizontal será necessário designar pessoas que serão responsáveis pela segurança, disseminação e infra-estrutura do projeto;
+* Investimento - Os wikis são baseados em software livre e podem ser hospedados em servidores de baixo custo, o que significa baixo investimento inicial. Porém, quanto mais utilizado, maior será a necessidade da empresa (ou rede) dispor de pessoas que fiquem responsáveis por assegurar o funcionamento do sistema.
