@@ -5,5 +5,5 @@
 	href="https://github.com/pagcontas/wiki/wiki">Equipe de Infraestrutura</a>
 </strong>
 <strong><a
-	href="https://github.com/pagcontas/wiki/wiki">Dúvidas</a>
+	href="https://github.com/pagcontas/wiki/wiki">Equipe de Teste</a>
 </strong>
