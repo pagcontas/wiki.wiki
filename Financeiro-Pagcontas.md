@@ -1,0 +1,2 @@
+**Setor Financeiro**: tem como principal objetivo a obtenção de capital para que a empresa se mantenha, analisa lucros e riscos, controla todo o patrimônio da empresa, emite relatórios tanto à direção como aos órgãos do governo e instituições, faz orçamentos e levantamento de custos de tudo o que a empresa usufrui ou precisa como, por exemplo, aluguel, salários, matéria-prima, compras em geral, etc.
+
