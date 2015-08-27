@@ -38,7 +38,7 @@ Não existe a opção no Netbeans
 
 * O glassfish não encontra o Data Source do glassfish-resources.xml 
 
-Onde a solução será criar manualmente o datasource do glassfish e o recurso JNDI, a interface gráfica do admin do servidor facilita essa criação. Exemplo.
+Onde a solução será criar manualmente o datasource do glassfish e o recurso JNDI, a interface gráfica do admin do servidor facilita essa criação. [Exemplo](https://github.com/pagcontas/wiki/wiki/Criando-um-JDBC-Resources-e-Connection-Pools-no-Glassfish)
 
 * A aplicação não executa no glassfish 4.x, apenas no 3.x 
 
