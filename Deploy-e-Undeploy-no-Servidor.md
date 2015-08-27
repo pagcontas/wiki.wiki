@@ -33,3 +33,40 @@ Clicar com o botão direito do mouse em cima do projeto e selecione primeiro a o
 **Undeploy**
 
 Não existe a opção no Netbeans
+
+### Possíveis Problemas ao usar o Xpert-Framework
+
+* O glassfish não encontra o Data Source do glassfish-resources.xml 
+
+Onde a solução será criar manualmente o datasource do glassfish e o recurso JNDI, a interface gráfica do admin do servidor facilita essa criação. Exemplo.
+
+* A aplicação não executa no glassfish 4.x, apenas no 3.x 
+
+A solução seria adicionar as seguintes propriedades no persistente.xml
+
+`<property name="hibernate.transaction.jta.platform"`
+                      `value="org.hibernate.service.jta.platform.internal.SunOneJtaPlatform" />`
+
+Como o glassfish 4, segue a especificicação Java EE 7, é interessante também atualizar as dependências no pom.xml (no projeto base padrão é a 4.0.0), para ele já fique preparado para a especificação JPA 2.1:
+
+**hibernate-core:**
+
+<dependency>
+            <groupId>org.hibernate</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>4.3.5.Final</version>
+</dependency>
+
+**hibernate-entitymanager:**
+
+<dependency>
+            <groupId>org.hibernate</groupId>
+            <artifactId>hibernate-entitymanager</artifactId>
+            <version>4.3.5.Final</version>
+</dependency>
+
+* Usando o SQL Server o LazyDataModelImpl não faz a paginação e lança um erro
+
+A solução seria configuração no persistence.xml
+
+`<property name="hibernate.jdbc.use_scrollable_resultset" value="false" /> `
