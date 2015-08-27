@@ -1,1 +1,1 @@
-Infraestrutura
+A **Equipe de Infraestrutura** tem como foco garantir que os equipamentos e sistemas utilizados estejam em perfeito funcionamento onde a mesma trabalha na manutenção de hardwares, gadgets, softwares e redes, a fim de prevenir e consertar falhas técnicas e agilizar os processos de trabalho.
