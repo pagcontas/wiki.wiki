@@ -25,3 +25,11 @@ Faça o mesmo procedimento do deploy de acesso ao glassfisher (localhost:4848) e
 
 
 ### Pelo NetBeans
+
+**Deploy**
+
+Clicar com o botão direito do mouse em cima do projeto e selecione primeiro a opção Limpar e Construir, depois que terminar clique novamente com o botão direito do mouse novamente em cima do projeto e clique em Executar.
+
+**Undeploy**
+
+Não existe a opção no Netbeans
