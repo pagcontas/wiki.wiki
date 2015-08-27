@@ -3,7 +3,7 @@
 </strong>
 <hr>
 **Equipes**
-<hr>
+
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Administrativo-Pagcontas">Administrativa</a>
 </strong><br>
