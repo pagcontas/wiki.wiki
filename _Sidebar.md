@@ -3,6 +3,9 @@
 </strong><br>
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Sobre">Sobre o Pagcontas</a>
+</strong><br>
+<strong><a
+	href="https://github.com/pagcontas/wiki/wiki/Sobre">Sistemas Docs</a>
 </strong>
 
 ### Equipe
