@@ -1,0 +1,15 @@
+Usando o pgAdmin III para acesso remoto
+
+Caso não tenha o PGadmin III , o link oficial para o download do mesmo é http://www.postgresql.org/download/
+
+Ao Instalar o programa , abra o mesmo e clique na opção para configurar a nova conexão.
+
+Após clicar nesta opção será aberta uma tela onde deverá incluir os dados de acesso ao banco com os campos;
+Name - Inclua o nome de sua base de dados ;
+Host - Endereço de aceso ao banco de dados , ou o endereço ip do servidor .
+Port - 5432
+Maintenance DB-Por padrão o programa assume como Postgres, Altere para o nome de sua base de dados ;
+Username - Usuário de acesso ao banco
+Password - Senha de acesso
+Veja um exemplo abaixo:
+
