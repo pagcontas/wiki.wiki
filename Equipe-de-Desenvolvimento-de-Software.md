@@ -5,6 +5,8 @@ Essa **Equipe de Software** tem como finalidade programar, codificar e testar si
 
 * [Configurando o Ambiente de Desenvolvimento](https://github.com/pagcontas/wiki/wiki/Configurando-o-Ambiente-de-Desenvolvimento)
 
+* [Usando o XpertFramework com glassfish](https://github.com/pagcontas/wiki/wiki/Usando-o-XpertFramework-com-Glassfish)
+
 * [Deploy e Undeploy no Servidor](https://github.com/pagcontas/wiki/wiki/Deploy-e-Undeploy-no-Servidor)
 
 * [Acesso Remoto com Glassfish](https://github.com/pagcontas/wiki/wiki/Acesso-Remoto-com-GlassFish)
