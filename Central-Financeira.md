@@ -1,6 +1,6 @@
 ### Sobre
 
-Sistema desenvolvimento pela equipe de TI do pascentas onde o mesmo tem como finalidade mostrar todos os ativos das empresa
+Sistema desenvolvido pela equipe de TI do Pagcontas onde o mesmo tem como finalidade mostrar todos os ativos das empresa
 
 ### Funcionalidades
 
