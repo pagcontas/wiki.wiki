@@ -1,8 +1,7 @@
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Sobre">Sobre o Pagcontas</a>
 </strong>
-<hr>
-**Equipes**
+**Equipe**<hr>
 
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Administrativo-Pagcontas">Administrativa</a>
