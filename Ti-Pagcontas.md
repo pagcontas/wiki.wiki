@@ -4,4 +4,4 @@ O setor de TI se divide basicamente em três áreas de atuação: infraestrutura
 
 * [Equipe de Infraestrutura](https://github.com/pagcontas/wiki/wiki/Equipe-de-Infraestrutura)
 
-* [Equipe de Desenvolvimento de Software](https://github.com/pagcontas/wiki/wiki/Equipe-de-Software)
+* [Equipe de Desenvolvimento de Software](https://github.com/pagcontas/wiki/wiki/Equipe-de-Desenvolvimento-de-Software)
