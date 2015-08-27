@@ -17,7 +17,7 @@
 	href="https://github.com/pagcontas/wiki/wiki/Diretoria-Pagcontas">Diretoria</a>
 </strong><br>
 <strong><a
-	href="https://github.com/pagcontas/wiki/wiki/Ti-Pagcontas">Financeiro</a>
+	href="https://github.com/pagcontas/wiki/wiki/Financeiro-Pagcontas">Financeiro</a>
 </strong><br>
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Lojas-Pagcontas">Lojas</a>
