@@ -24,6 +24,8 @@ Observação: O JDK tem que estar instalado.
 
 7º: O Glassfish4 já vem configurado no Netbeans
 
+**Instalação no Windows e Mac é a mesma coisa só baixar o arquivo e Next e Next(Avançar) **
+
 
 ### Instalando e Configurando o Postgresql com pgAdmin III
 
@@ -61,4 +63,4 @@ Feito isso, basta reiniciar o PostgreSQL.
 
 # /etc/init.d/postgresql-8.3 restart 
 
-Pronto! 
+**Instalação no Windows e Mac é a mesma coisa só baixar o arquivo e Next e Next(Avançar) **
