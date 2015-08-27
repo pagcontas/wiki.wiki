@@ -45,7 +45,7 @@ Essa **Equipe de Software** tem como finalidade programar, codificar e testar si
 
 [Java](http://www.trabalhosfeitos.com/topicos/artigos-cientificos-sobre-java/0)
 
-### Aulas videos
+### Video Aula
 
 [Materias sobre profissionais de TI - Globo](http://g1.globo.com/jornal-da-globo/noticia/2013/04/empresas-buscam-profissionais-qualificados-e-criativos-em-ti.html)
 
