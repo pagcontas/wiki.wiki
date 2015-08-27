@@ -1,4 +1,7 @@
 <strong><a
+	href="https://github.com/pagcontas/wiki/wiki/Wiki-Pagcontas">Home Wiki Pagcontas</a>
+</strong>
+<strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Sobre">Sobre o Pagcontas</a>
 </strong>
 
