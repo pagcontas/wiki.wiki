@@ -1,1 +1,1 @@
-Banco de dados
+**Administrador de banco de dados**, comumente chamado de DBA (sigla em inglês de Database administrator), é o profissional responsável por gerenciar, instalar, configurar, atualizar e monitorar um banco de dados ou sistemas de bancos de dados.[1]
