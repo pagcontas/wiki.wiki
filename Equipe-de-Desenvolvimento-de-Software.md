@@ -9,6 +9,8 @@ Essa **Equipe de Software** tem como finalidade programar, codificar e testar si
 
 * [Deploy e Undeploy no Servidor](https://github.com/pagcontas/wiki/wiki/Deploy-e-Undeploy-no-Servidor)
 
+* [Configurando um JDBC Resource e Connection Pools Manualmente no Glassfish](https://github.com/pagcontas/wiki/wiki/Criando-um-JDBC-Resources-e-Connection-Pools-no-Glassfish)
+
 * [Acesso Remoto com Glassfish](https://github.com/pagcontas/wiki/wiki/Acesso-Remoto-com-GlassFish)
 
 * [Backup e Restore usando pgAdmin III](https://github.com/pagcontas/wiki/wiki/Backup-e-Restore-usando-pgAdmin-III)
