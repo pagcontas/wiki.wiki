@@ -33,3 +33,12 @@ Essa **Equipe de Software** tem como finalidade programar, codificar e testar si
 
 ### Artigos sugeridos
 
+[Javascript](http://javascriptbrasil.com/category/artigos/)
+
+[Java](http://www.trabalhosfeitos.com/topicos/artigos-cientificos-sobre-java/0)
+
+### Aulas videos
+
+[Materias sobre profissionais de TI - Globo](http://g1.globo.com/jornal-da-globo/noticia/2013/04/empresas-buscam-profissionais-qualificados-e-criativos-em-ti.html)
+
+[Tendencias em TI - Olhar Digital](http://olhardigital.uol.com.br/video/saiba-o-que-e-tendencia-em-ti-para-2015/45856)
