@@ -20,4 +20,8 @@ Arquivo (File)/Abrir Projeto (Open Project) no NetBeans, e depois procure o loca
 
 No Netbeans vá em Arquivo/Novo Projeto depois na Categoria escolha a opção Maven/Arquétipo e clique em Próximo/Next como mostrado an imagem abaixo:
 
+![](https://github.com/pagcontas/Imagens/blob/master/pasta1/NovoProjeto.png)
+
 Na próxima tela que abrir digite xpert nos Arquétipos Conhecidos abaixo ira aparecer a opção do xpert-framework-war-archetype depois preencha os campos que ele pede e avança depois selecione o nome do projeto e finalize.
+
+![](https://github.com/pagcontas/Imagens/blob/master/pasta1/NovoProjeto2.png)
