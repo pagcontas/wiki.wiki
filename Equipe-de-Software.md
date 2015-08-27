@@ -9,6 +9,8 @@ Essa **Equipe de Software** tem como finalidade programar, codificar e testar si
 
 * [Acesso Remoto com Glassfish](https://github.com/pagcontas/wiki/wiki/Acesso-Remoto-com-GlassFish)
 
+* [Usando o pgAdmin III para acesso remoto](https://github.com/pagcontas/wiki/wiki/PgAdmin-Acesso-Remoto)
+
 ### Cursos necessários para Função
 
 * [Programação Orientada a Objeto com Java](http://www.caelum.com.br/apostila-java-orientacao-objetos/)
