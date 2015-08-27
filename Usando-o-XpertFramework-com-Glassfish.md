@@ -25,3 +25,5 @@ No Netbeans vá em Arquivo/Novo Projeto depois na Categoria escolha a opção Ma
 Na próxima tela que abrir digite xpert nos Arquétipos Conhecidos abaixo ira aparecer a opção do xpert-framework-war-archetype depois preencha os campos que ele pede e avança depois selecione o nome do projeto e finalize.
 
 ![](https://github.com/pagcontas/Imagens/blob/master/pasta1/NovoProjeto2.png)
+
+Agora só dar deploy e pronto!
