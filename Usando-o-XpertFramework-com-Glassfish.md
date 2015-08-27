@@ -1,5 +1,10 @@
 ### Sobre
 
+O xpert-framework surgiu com o objetivo de facilitar o desenvolvimento com JavaEE. Ao longo da experiência prática de desenvolvimento de projetos grandes surgiram problemas e a necessidade de alguns incrementos que a especificação do JavaEE e suas implementações não fornecem.
+
+Além de JavaEE, o xpert-framework é fortemente ligado ao framework hibernate e ao primefaces, por isso ele também provê utilitários nessas tecnologias.
+
+Esse framework pode ser considerado como um conjunto de componentes e utilitários, pois o núcleo do desenvolvimento nos projetos que utilizam ele continua sendo a linguagem java e especificações da tecnologia JavaEE.
 
 ### Começando a usar
 
@@ -10,3 +15,5 @@ Nesse link está toda a documentação necessária para uso do mesmo, vá no men
 Depois de finalizado o Download abra o Netbeans e em seguida abra esse Archetype como um projeto. 
 
 Arquivo (File)/Abrir Projeto (Open Project) no NetBeans, e depois procure o local que foi baixado o arquivo Archetype. Feito isso agora devera ser feito o seguinte procedimento: Clicar em cima desse projeto que abriu e selecionar a opção Limpar e Construir, fazendo isso ira forçar o Netbeans de baixar todas as bibliotecas necessárias a utilização do xpertframework (necessita de internet pra isso).
+
+### Criando um projeto com xpertframework
