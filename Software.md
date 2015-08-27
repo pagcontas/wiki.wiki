@@ -1,1 +1,1 @@
-Software
+Essa **Equipe de Software** tem como finalidade programar, codificar e testar sistemas. Executar a manutenção dos sistemas, fazendo eventuais correções necessárias, visando atender às necessidades dos usuários. Desenvolve trabalhos de montagem, depuração e testes de programas, executando serviços de manutenção nos programas já desenvolvidos.
