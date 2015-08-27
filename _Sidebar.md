@@ -6,7 +6,6 @@
 </strong>
 
 ### Equipe
-
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Administrativo-Pagcontas">Administrativa</a>
 </strong><br>
