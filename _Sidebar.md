@@ -1,6 +1,7 @@
 <strong><a
 	href="https://github.com/pagcontas/wiki/wiki/Sobre">Sobre o Pagcontas</a>
 </strong>
+
 **Equipe**<hr>
 
 <strong><a
