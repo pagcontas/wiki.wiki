@@ -47,6 +47,8 @@ Essa **Equipe de Software** tem como finalidade programar, codificar e testar si
 
 ### Video Aula
 
-[Materias sobre profissionais de TI - Globo](http://g1.globo.com/jornal-da-globo/noticia/2013/04/empresas-buscam-profissionais-qualificados-e-criativos-em-ti.html)
+[Curso Web TI](https://www.youtube.com/user/cursosemvideo)
 
-[Tendencias em TI - Olhar Digital](http://olhardigital.uol.com.br/video/saiba-o-que-e-tendencia-em-ti-para-2015/45856)
+[Cursos de Java](https://www.youtube.com/user/java8cia)
+
+[Java](https://www.youtube.com/user/java)
