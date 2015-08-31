@@ -39,11 +39,13 @@ Essa **Equipe de Software** tem como finalidade programar, codificar e testar si
 
 * [Primefaces](http://www.primefaces.org)
 
+* [Selenium Api Java](http://www.primefaces.org)
+
 ### Artigos sugeridos
 
 [Javascript](http://javascriptbrasil.com/category/artigos/)
 
-[Java](http://www.trabalhosfeitos.com/topicos/artigos-cientificos-sobre-java/0)
+[Java](http://docs.seleniumhq.org)
 
 ### Video Aula
 
